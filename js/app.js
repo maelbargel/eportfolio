@@ -100,6 +100,13 @@
 
   /* Description : liste à puces si c'est un tableau, sinon paragraphe */
   function descHtml(v) {
+    if (v && v.sections) {
+      return (v.intro ? '<p class="desc">' + esc(v.intro) + '</p>' : '') +
+        v.sections.map(function (s) {
+          return '<section class="part"><h4>' + esc(s.title) + '</h4>' + (s.intro ? '<p class="desc">' + esc(s.intro) + '</p>' : '') + descHtml(s.items) + '</section>';
+        }).join('') +
+        (v.outro ? '<p class="desc">' + esc(v.outro) + '</p>' : '');
+    }
     if (Array.isArray(v)) return '<ul class="bullets">' + v.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
     return '<p class="desc">' + esc(v) + '</p>';
   }

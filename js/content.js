@@ -162,15 +162,49 @@ window.SITE = {
       tags:    { fr: ["Erasmus+", "Astronomie", "5 partenaires"], en: ["Erasmus+", "Astronomy", "5 partners"] }
     },
     {
-      id: "japon", state: "done", lat: 35.68, lon: 139.69, placeholder: true,
+      id: "japon", state: "done", lat: 35.68, lon: 139.69,
       place: { fr: "Japon", en: "Japan" },
-      art: "sun", img: "", more: "",
-      eyebrow: { fr: "Séjour linguistique", en: "Language stay" },
+      art: "sun", img: "",
+      eyebrow: { fr: "Séjour linguistique et stage", en: "Language stay and internship" },
       title:   { fr: "Séjour linguistique au Japon", en: "Language stay in Japan" },
-      role:    { fr: "Année à ajouter", en: "Year to be added" },
-      desc:    { fr: "Description à venir : le déroulé du séjour, ce que j'y ai appris et ce que j'en retiens.",
-                 en: "Description coming soon: how the stay went, what I learned there and what I took from it." },
-      tags:    { fr: ["Japonais", "Séjour linguistique"], en: ["Japanese", "Language stay"] }
+      role:    { fr: "Juillet – août 2026 · 7 semaines", en: "July – August 2026 · 7 weeks" },
+      /* desc avec sections : une phrase d'intro, des parties (titre + puces) et une conclusion */
+      desc: {
+        fr: {
+          intro: "Un séjour en deux parties : 3 semaines de cours de japonais, puis 4 semaines de stage dans un hôtel pour pratiquer la langue.",
+          sections: [
+            { title: "3 semaines de cours – Tokyo et Yokohama",
+              intro: "En plus des cours de japonais :",
+              items: ["Visite d'Exotec, une entreprise française de robotique",
+                      "Échange avec des lycéens japonais du Sugino Fashion College, à Meguro",
+                      "2 jours d'activités dans une maison traditionnelle japonaise : cérémonie du thé, préparation de gyozas et initiation au koto"] },
+            { title: "4 semaines de stage – hôtel Hannari, Izu-Kogen",
+              items: ["Préparation des chambres : ménage, vaisselle, lits, boissons",
+                      "Plonge",
+                      "Aide au port des livraisons de repas (hôtel avec service en chambre)",
+                      "Entretien extérieur : souffleuse et désherbage"] }
+          ],
+          outro: "J'ai effectué ces tâches en cherchant à communiquer avec les employés pour mettre mon japonais en pratique."
+        },
+        en: {
+          intro: "A stay in two parts: 3 weeks of Japanese classes, followed by a 4-week internship in a hotel to practise the language.",
+          sections: [
+            { title: "3 weeks of classes – Tokyo and Yokohama",
+              intro: "Alongside the Japanese classes:",
+              items: ["Visit to Exotec, a French robotics company",
+                      "Exchange with Japanese high school students from Sugino Fashion College, in Meguro",
+                      "2 days of activities in a traditional Japanese house: tea ceremony, making gyoza and an introduction to the koto"] },
+            { title: "4-week internship – Hannari hotel, Izu-Kogen",
+              items: ["Preparing rooms: cleaning, tableware, beds, drinks",
+                      "Washing dishes",
+                      "Helping carry meal deliveries (the hotel offered in-room dining)",
+                      "Outdoor upkeep: leaf blowing and weeding"] }
+          ],
+          outro: "I carried out these tasks while making a point of talking with the staff to put my Japanese into practice."
+        }
+      },
+      tags: { fr: ["Japonais", "Stage", "Hôtellerie", "Immersion culturelle", "Communication interculturelle"],
+              en: ["Japanese", "Internship", "Hospitality", "Cultural immersion", "Intercultural communication"] }
     }
   ],
 
