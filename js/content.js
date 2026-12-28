@@ -205,6 +205,17 @@ window.SITE = {
       },
       tags: { fr: ["Japonais", "Stage", "Hôtellerie", "Immersion culturelle", "Communication interculturelle"],
               en: ["Japanese", "Internship", "Hospitality", "Cultural immersion", "Intercultural communication"] }
+    },
+    {
+      id: "uqac", state: "plan", lat: 48.43, lon: -71.06,
+      place: { fr: "Québec", en: "Quebec" },
+      art: "game", img: "", more: "https://programmes.uqac.ca/1537",
+      eyebrow: { fr: "Projet de double diplôme", en: "Planned double degree" },
+      title:   { fr: "Maîtrise en informatique (jeux vidéo) à l'UQAC", en: "Master's in Computer Science (video games) at UQAC" },
+      role:    { fr: "Chicoutimi, Québec · 2 semestres envisagés", en: "Chicoutimi, Quebec · 2 semesters planned" },
+      desc:    { fr: "Mon objectif est d'effectuer un double diplôme à l'Université du Québec à Chicoutimi (UQAC), au sein de la maîtrise en informatique, concentration jeux vidéo. J'y passerais 2 semestres pour suivre des cours sur le jeu vidéo tout en poursuivant ma formation actuelle en génie logiciel.",
+                 en: "My goal is to complete a double degree at the Université du Québec à Chicoutimi (UQAC), in the Master's in Computer Science with a video game concentration. I would spend 2 semesters there taking video game courses while continuing my current training in software engineering." },
+      tags:    { fr: ["Double diplôme", "Jeux vidéo", "Génie logiciel", "Québec"], en: ["Double degree", "Video games", "Software engineering", "Quebec"] }
     }
   ],
 
