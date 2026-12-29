@@ -209,7 +209,7 @@ window.SITE = {
     {
       id: "uqac", state: "plan", lat: 48.43, lon: -71.06,
       place: { fr: "Québec", en: "Quebec" },
-      art: "game", img: "", more: "https://programmes.uqac.ca/1537",
+      art: "game", img: "", more: "https://www.uqac.ca/programme/1537-maitrise-en-informatique-jeux-video/",
       eyebrow: { fr: "Projet de double diplôme", en: "Planned double degree" },
       title:   { fr: "Maîtrise en informatique (jeux vidéo) à l'UQAC", en: "Master's in Computer Science (video games) at UQAC" },
       role:    { fr: "Chicoutimi, Québec · 2027-2028 · 2 semestres envisagés", en: "Chicoutimi, Quebec · 2027–2028 · 2 semesters planned" },
