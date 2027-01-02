@@ -273,14 +273,16 @@
   }
   function carriere() {
     var u = ui(), c = S.cfg;
-    var doc = function (key, descKey, titleKey, btnKey) {
-      var has = !!c[key];
-      return '<article class="doc' + (has ? '' : ' todo') + '"><span class="doc-ico">' + ICON.doc + '</span><div><h3>' + esc(u[titleKey || key]) + '</h3><p>' + esc(u[descKey]) + '</p>' +
-        (has ? '' : '<span class="badge todo">' + esc(u.placeholder) + '</span>') + '</div>' +
-        '<a class="btn"' + fileAttrs(c[key]) + '>' + esc(u[btnKey || 'download']) + ICON.dl + '</a></article>';
+    var card = function (file, title, desc, btn) {
+      return '<article class="doc' + (file ? '' : ' todo') + '"><span class="doc-ico">' + ICON.doc + '</span><div><h3>' + esc(title) + '</h3><p>' + esc(desc) + '</p>' +
+        (file ? '' : '<span class="badge todo">' + esc(u.placeholder) + '</span>') + '</div>' +
+        '<a class="btn"' + fileAttrs(file) + '>' + esc(btn) + ICON.dl + '</a></article>';
     };
+    var doc = function (key, descKey, titleKey, btnKey) { return card(c[key], u[titleKey || key], u[descKey], u[btnKey || 'download']); };
+    var reports = (S.reports || []).map(function (r) { return card(r.file, t(r.title), t(r.desc), u.reportBtn); }).join('');
     return '<section class="sec"><h2 class="sec-title">' + esc(u.secCv) + '</h2><div class="docs">' + doc('cvFr', 'cvFrDesc') + doc('cvEn', 'cvEnDesc') + '</div></section>' +
       '<section class="sec"><h2 class="sec-title">' + esc(u.secApplication) + '</h2><div class="docs">' + doc('jobAd', 'jobAdDesc', 'jobAdTitle', 'jobAdBtn') + doc('coverLetter', 'coverDesc', 'coverTitle', 'coverBtn') + '</div></section>' +
+      (reports ? '<section class="sec"><h2 class="sec-title">' + esc(u.secReports) + '</h2><div class="docs">' + reports + '</div></section>' : '') +
       '<section class="sec"><h2 class="sec-title">' + esc(u.secJan) + '</h2><div class="docs">' + doc('janPresentation', 'janDesc', 'janTitle', 'janBtn') + '</div></section>' +
       '<section class="sec"><h2 class="sec-title">' + esc(u.secVideos) + '</h2><div class="videos">' +
         videoBlock(c.videoPitch, u.pitchTitle, u.pitchLabel, '02:56') + videoBlock(c.videoJp, u.jpTitle, u.jpLabel, '') + '</div></section>' +

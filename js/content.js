@@ -47,7 +47,7 @@ window.SITE = {
       /* Page carrière */
       secCv: "Mes CV", secVideos: "Mes vidéos de présentation", secLinkedin: "Sur LinkedIn",
       cvFrDesc: "Curriculum vitae en français", cvEnDesc: "Curriculum vitae en anglais",
-      secApplication: "Dossier de candidature", secJan: "Présentation de janvier",
+      secApplication: "Dossier de candidature", secJan: "Présentation de janvier", secReports: "Rapports de stage", reportBtn: "Lire le rapport",
       jobAdTitle: "Annonce choisie", jobAdDesc: "L'offre d'emploi ou de stage à laquelle je candidate.", jobAdBtn: "Voir l'annonce",
       coverTitle: "Lettre de motivation", coverDesc: "Ma lettre de motivation pour cette annonce, avec mes CV ci-dessus.", coverBtn: "Télécharger la lettre",
       janTitle: "Présentation de janvier", janDesc: "Diapositives de mes recherches sur mon projet professionnel (PPP).", janBtn: "Voir la présentation",
@@ -78,7 +78,7 @@ window.SITE = {
       closeCard: "Close card", places: "Places", placeholder: "To be completed",
       secCv: "My CVs", secVideos: "My introduction videos", secLinkedin: "On LinkedIn",
       cvFrDesc: "Curriculum vitae in French", cvEnDesc: "Curriculum vitae in English",
-      secApplication: "Application file", secJan: "January presentation",
+      secApplication: "Application file", secJan: "January presentation", secReports: "Internship reports", reportBtn: "Read the report",
       jobAdTitle: "Chosen job ad", jobAdDesc: "The job or internship offer I am applying to.", jobAdBtn: "View the ad",
       coverTitle: "Cover letter", coverDesc: "My cover letter for this ad, to go with my CVs above.", coverBtn: "Download the letter",
       janTitle: "January presentation", janDesc: "Slides on the research I did for my professional project (PPP).", janBtn: "View the presentation",
@@ -87,6 +87,14 @@ window.SITE = {
       linkedinText: "Find my background and projects on my LinkedIn profile.", openProfile: "View my profile"
     }
   },
+
+  /* Rapports de stage (page Développement de carrière). Pour en ajouter un : copie un bloc.
+     file : chemin du PDF, ex. "docs/rapport-stage-japon.pdf" (laisse "" tant qu'il n'est pas prêt). */
+  reports: [
+    { file: "",
+      title: { fr: "Rapport de stage – Japon", en: "Internship report – Japan" },
+      desc:  { fr: "Stage de 4 semaines dans un hôtel à Izu-Kogen (Hannari), été 2026.", en: "4-week internship in a hotel in Izu-Kogen (Hannari), summer 2026." } }
+  ],
 
   /* Pages : ordre du menu */
   pages: [
