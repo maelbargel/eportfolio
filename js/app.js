@@ -273,11 +273,15 @@
   }
   function carriere() {
     var u = ui(), c = S.cfg;
-    var doc = function (key, descKey) {
-      return '<article class="doc"><span class="doc-ico">' + ICON.doc + '</span><div><h3>' + esc(u[key]) + '</h3><p>' + esc(u[descKey]) + '</p></div>' +
-        '<a class="btn"' + fileAttrs(c[key]) + '>' + esc(u.download) + ICON.dl + '</a></article>';
+    var doc = function (key, descKey, titleKey, btnKey) {
+      var has = !!c[key];
+      return '<article class="doc' + (has ? '' : ' todo') + '"><span class="doc-ico">' + ICON.doc + '</span><div><h3>' + esc(u[titleKey || key]) + '</h3><p>' + esc(u[descKey]) + '</p>' +
+        (has ? '' : '<span class="badge todo">' + esc(u.placeholder) + '</span>') + '</div>' +
+        '<a class="btn"' + fileAttrs(c[key]) + '>' + esc(u[btnKey || 'download']) + ICON.dl + '</a></article>';
     };
     return '<section class="sec"><h2 class="sec-title">' + esc(u.secCv) + '</h2><div class="docs">' + doc('cvFr', 'cvFrDesc') + doc('cvEn', 'cvEnDesc') + '</div></section>' +
+      '<section class="sec"><h2 class="sec-title">' + esc(u.secApplication) + '</h2><div class="docs">' + doc('jobAd', 'jobAdDesc', 'jobAdTitle', 'jobAdBtn') + doc('coverLetter', 'coverDesc', 'coverTitle', 'coverBtn') + '</div></section>' +
+      '<section class="sec"><h2 class="sec-title">' + esc(u.secJan) + '</h2><div class="docs">' + doc('janPresentation', 'janDesc', 'janTitle', 'janBtn') + '</div></section>' +
       '<section class="sec"><h2 class="sec-title">' + esc(u.secVideos) + '</h2><div class="videos">' +
         videoBlock(c.videoPitch, u.pitchTitle, u.pitchLabel, '02:56') + videoBlock(c.videoJp, u.jpTitle, u.jpLabel, '') + '</div></section>' +
       '<section class="sec"><h2 class="sec-title">' + esc(u.secLinkedin) + '</h2>' +

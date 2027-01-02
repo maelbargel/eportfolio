@@ -14,6 +14,9 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/ma%C3%ABl-bargel-754b71386/",
     cvFr: "docs/CV-Mael-Bargel-FR.pdf",
     cvEn: "docs/CV-Mael-Bargel-EN.pdf",
+    jobAd: "",          /* annonce choisie, ex. "docs/annonce.pdf" */
+    coverLetter: "",    /* lettre de motivation, ex. "docs/lettre-motivation.pdf" */
+    janPresentation: "", /* présentation de janvier, ex. "docs/presentation-janvier.pdf" */
     email: "bargelmael@gmail.com",
     phone: { fr: "06 02 17 90 03", en: "+33 6 02 17 90 03" }
   },
@@ -44,6 +47,10 @@ window.SITE = {
       /* Page carrière */
       secCv: "Mes CV", secVideos: "Mes vidéos de présentation", secLinkedin: "Sur LinkedIn",
       cvFrDesc: "Curriculum vitae en français", cvEnDesc: "Curriculum vitae en anglais",
+      secApplication: "Dossier de candidature", secJan: "Présentation de janvier",
+      jobAdTitle: "Annonce choisie", jobAdDesc: "L'offre d'emploi ou de stage à laquelle je candidate.", jobAdBtn: "Voir l'annonce",
+      coverTitle: "Lettre de motivation", coverDesc: "Ma lettre de motivation pour cette annonce, avec mes CV ci-dessus.", coverBtn: "Télécharger la lettre",
+      janTitle: "Présentation de janvier", janDesc: "Diapositives de mes recherches sur mon projet professionnel (PPP).", janBtn: "Voir la présentation",
       download: "Télécharger le CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
       jpTitle: "Présentation en japonais", jpLabel: "Vidéo de présentation en japonais", watchYoutube: "Voir sur YouTube",
       linkedinText: "Retrouve mon parcours et mes projets sur mon profil LinkedIn.", openProfile: "Voir mon profil"
@@ -71,6 +78,10 @@ window.SITE = {
       closeCard: "Close card", places: "Places", placeholder: "To be completed",
       secCv: "My CVs", secVideos: "My introduction videos", secLinkedin: "On LinkedIn",
       cvFrDesc: "Curriculum vitae in French", cvEnDesc: "Curriculum vitae in English",
+      secApplication: "Application file", secJan: "January presentation",
+      jobAdTitle: "Chosen job ad", jobAdDesc: "The job or internship offer I am applying to.", jobAdBtn: "View the ad",
+      coverTitle: "Cover letter", coverDesc: "My cover letter for this ad, to go with my CVs above.", coverBtn: "Download the letter",
+      janTitle: "January presentation", janDesc: "Slides on the research I did for my professional project (PPP).", janBtn: "View the presentation",
       download: "Download CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
       jpTitle: "Introduction in Japanese", jpLabel: "Introduction video in Japanese", watchYoutube: "Watch on YouTube",
       linkedinText: "Find my background and projects on my LinkedIn profile.", openProfile: "View my profile"

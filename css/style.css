@@ -363,6 +363,8 @@ footer { margin-top: 96px; padding-top: 40px; padding-bottom: calc(40px + env(sa
   background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px 26px; box-shadow: var(--shadow);
 }
 .doc .btn { grid-column: 1 / -1; justify-self: start; margin-top: 6px; }
+.doc.todo { border-style: dashed; box-shadow: none; }
+.doc .badge { display: inline-block; margin-top: 6px; }
 .doc-ico, .li-ico { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; color: #fff; background: linear-gradient(145deg, var(--media-a), var(--media-b)); }
 .doc-ico svg, .li-ico svg { width: 28px; height: 28px; }
 .doc h3, .li-card h3 { font-size: 1.2rem; }
