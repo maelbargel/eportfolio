@@ -67,7 +67,7 @@
     return ' aria-disabled="true" title="' + esc(ui().toAdd) + '"';
   }
   function fileAttrs(url) {
-    if (url) return ' href="' + esc(url) + '" download';
+    if (url) return ' href="' + esc(url) + '" target="_blank" rel="noopener"';
     return ' aria-disabled="true" title="' + esc(ui().toAdd) + '"';
   }
 

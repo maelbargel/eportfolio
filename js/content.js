@@ -49,9 +49,9 @@ window.SITE = {
       cvFrDesc: "Curriculum vitae en français", cvEnDesc: "Curriculum vitae en anglais",
       secApplication: "Dossier de candidature", secJan: "Présentation de janvier", secReports: "Rapports de stage", reportBtn: "Lire le rapport",
       jobAdTitle: "Annonce choisie", jobAdDesc: "L'offre d'emploi ou de stage à laquelle je candidate.", jobAdBtn: "Voir l'annonce",
-      coverTitle: "Lettre de motivation", coverDesc: "Ma lettre de motivation pour cette annonce, avec mes CV ci-dessus.", coverBtn: "Télécharger la lettre",
+      coverTitle: "Lettre de motivation", coverDesc: "Ma lettre de motivation pour cette annonce, avec mes CV ci-dessus.", coverBtn: "Ouvrir la lettre",
       janTitle: "Présentation de janvier", janDesc: "Diapositives de mes recherches sur mon projet professionnel (PPP).", janBtn: "Voir la présentation",
-      download: "Télécharger le CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
+      download: "Ouvrir le CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
       jpTitle: "Présentation en japonais", jpLabel: "Vidéo de présentation en japonais", watchYoutube: "Voir sur YouTube",
       linkedinText: "Retrouve mon parcours et mes projets sur mon profil LinkedIn.", openProfile: "Voir mon profil"
     },
@@ -80,9 +80,9 @@ window.SITE = {
       cvFrDesc: "Curriculum vitae in French", cvEnDesc: "Curriculum vitae in English",
       secApplication: "Application file", secJan: "January presentation", secReports: "Internship reports", reportBtn: "Read the report",
       jobAdTitle: "Chosen job ad", jobAdDesc: "The job or internship offer I am applying to.", jobAdBtn: "View the ad",
-      coverTitle: "Cover letter", coverDesc: "My cover letter for this ad, to go with my CVs above.", coverBtn: "Download the letter",
+      coverTitle: "Cover letter", coverDesc: "My cover letter for this ad, to go with my CVs above.", coverBtn: "Open the letter",
       janTitle: "January presentation", janDesc: "Slides on the research I did for my professional project (PPP).", janBtn: "View the presentation",
-      download: "Download CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
+      download: "Open CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
       jpTitle: "Introduction in Japanese", jpLabel: "Introduction video in Japanese", watchYoutube: "Watch on YouTube",
       linkedinText: "Find my background and projects on my LinkedIn profile.", openProfile: "View my profile"
     }
