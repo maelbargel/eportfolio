@@ -147,6 +147,13 @@
     });
   }
 
+  function docLinks(d) {
+    if (!d.docs || !d.docs.length) return '';
+    return '<ul class="doclinks">' + d.docs.map(function (x) {
+      return '<li><a href="' + esc(x.file) + '" target="_blank" rel="noopener">' + ICON.doc + esc(t(x.label)) + '</a></li>';
+    }).join('') + '</ul>';
+  }
+
   function card(d, i, kind) {
     var u = ui();
     var state = d.state ? '<span class="badge st-' + d.state + '">' + esc(u['state' + d.state.charAt(0).toUpperCase() + d.state.slice(1)]) + '</span>' : '';
@@ -164,7 +171,7 @@
       '<h3>' + esc(t(d.title)) + '</h3>' + (d.role ? '<p class="role">' + esc(t(d.role)) + '</p>' : '') +
       descHtml(t(d.desc)) +
       (tags.length ? '<ul class="tags">' + tags.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
-      more + '</div><div class="item-media' + mcls + '"' + mstyle + '>' + media + '</div>' + (d.stats ? statsBlock(d) : '') + '</article>';
+      more + docLinks(d) + '</div><div class="item-media' + mcls + '"' + mstyle + '>' + media + '</div>' + (d.stats ? statsBlock(d) : '') + '</article>';
   }
   function simpleList(arr) { return '<div class="stack">' + arr.map(function (d, i) { return card(d, i); }).join('') + '</div>'; }
 
@@ -279,7 +286,7 @@
         '<a class="btn"' + fileAttrs(file) + '>' + esc(btn) + ICON.dl + '</a></article>';
     };
     var doc = function (key, descKey, titleKey, btnKey) { return card(c[key], u[titleKey || key], u[descKey], u[btnKey || 'download']); };
-    var reports = (S.reports || []).map(function (r) { return card(r.file, t(r.title), t(r.desc), u.reportBtn); }).join('');
+    var reports = (S.reports || []).map(function (r) { return card(r.file, t(r.title), t(r.desc), r.btn ? t(r.btn) : u.reportBtn); }).join('');
     return '<section class="sec"><h2 class="sec-title">' + esc(u.secCv) + '</h2><div class="docs">' + doc('cvFr', 'cvFrDesc') + doc('cvEn', 'cvEnDesc') + '</div></section>' +
       '<section class="sec"><h2 class="sec-title">' + esc(u.secApplication) + '</h2><div class="docs">' + doc('jobAd', 'jobAdDesc', 'jobAdTitle', 'jobAdBtn') + doc('coverLetter', 'coverDesc', 'coverTitle', 'coverBtn') + '</div></section>' +
       (reports ? '<section class="sec"><h2 class="sec-title">' + esc(u.secReports) + '</h2><div class="docs">' + reports + '</div></section>' : '') +

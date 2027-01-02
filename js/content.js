@@ -93,7 +93,10 @@ window.SITE = {
   reports: [
     { file: "",
       title: { fr: "Rapport de stage – Japon", en: "Internship report – Japan" },
-      desc:  { fr: "Stage de 4 semaines dans un hôtel à Izu-Kogen (Hannari), été 2026.", en: "4-week internship in a hotel in Izu-Kogen (Hannari), summer 2026." } }
+      desc:  { fr: "Stage de 4 semaines dans un hôtel à Izu-Kogen (Hannari), été 2026.", en: "4-week internship in a hotel in Izu-Kogen (Hannari), summer 2026." } },
+    { file: "docs/attestation-sejour-japon.pdf", btn: { fr: "Voir l'attestation", en: "View the certificate" },
+      title: { fr: "Attestation de stage – Japon", en: "Internship certificate – Japan" },
+      desc:  { fr: "Attestation de l'Intercultural Society for the Arts (Tokyo) : séminaire du 6 au 25 juillet, stage à l'hôtel du 27 juillet au 22 août 2026. Document en anglais.", en: "Certificate from the Intercultural Society for the Arts (Tokyo): seminar from 6 to 25 July, hotel internship from 27 July to 22 August 2026." } }
   ],
 
   /* Pages : ordre du menu */
@@ -186,7 +189,8 @@ window.SITE = {
       art: "sun", img: "",
       eyebrow: { fr: "Séjour linguistique et stage", en: "Language stay and internship" },
       title:   { fr: "Séjour linguistique au Japon", en: "Language stay in Japan" },
-      role:    { fr: "Juillet – août 2026 · 7 semaines", en: "July – August 2026 · 7 weeks" },
+      role:    { fr: "6 juillet – 22 août 2026 · 7 semaines", en: "6 July – 22 August 2026 · 7 weeks" },
+      docs:    [{ file: "docs/attestation-sejour-japon.pdf", label: { fr: "Attestation de séjour (PDF, en anglais)", en: "Certificate of stay (PDF)" } }],
       /* desc avec sections : une phrase d'intro, des parties (titre + puces) et une conclusion */
       desc: {
         fr: {
