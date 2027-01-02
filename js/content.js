@@ -14,7 +14,7 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/ma%C3%ABl-bargel-754b71386/",
     cvFr: "docs/CV-Mael-Bargel-FR.pdf",
     cvEn: "docs/CV-Mael-Bargel-EN.pdf",
-    jobAd: "",          /* annonce choisie, ex. "docs/annonce.pdf" */
+    jobAd: "",          /* poste visé, ex. "docs/poste-vise.pdf" */
     coverLetter: "",    /* lettre de motivation, ex. "docs/lettre-motivation.pdf" */
     janPresentation: "", /* présentation de janvier, ex. "docs/presentation-janvier.pdf" */
     email: "bargelmael@gmail.com",
@@ -48,7 +48,7 @@ window.SITE = {
       secCv: "Mes CV", secVideos: "Mes vidéos de présentation", secLinkedin: "Sur LinkedIn",
       cvFrDesc: "Curriculum vitae en français", cvEnDesc: "Curriculum vitae en anglais",
       secApplication: "Dossier de candidature", secJan: "Présentation de janvier", secReports: "Rapports de stage", reportBtn: "Lire le rapport",
-      jobAdTitle: "Annonce choisie", jobAdDesc: "L'offre d'emploi ou de stage à laquelle je candidate.", jobAdBtn: "Voir l'annonce",
+      jobAdTitle: "Poste visé", jobAdDesc: "Description du poste d'ingénieur logiciel junior dans le jeu vidéo que je vise à l'issue de ma formation.", jobAdBtn: "Voir le poste",
       coverTitle: "Lettre de motivation", coverDesc: "Ma lettre de motivation pour cette annonce, avec mes CV ci-dessus.", coverBtn: "Ouvrir la lettre",
       janTitle: "Présentation de janvier", janDesc: "Diapositives de mes recherches sur mon projet professionnel (PPP).", janBtn: "Voir la présentation",
       download: "Ouvrir le CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
@@ -79,7 +79,7 @@ window.SITE = {
       secCv: "My CVs", secVideos: "My introduction videos", secLinkedin: "On LinkedIn",
       cvFrDesc: "Curriculum vitae in French", cvEnDesc: "Curriculum vitae in English",
       secApplication: "Application file", secJan: "January presentation", secReports: "Internship reports", reportBtn: "Read the report",
-      jobAdTitle: "Chosen job ad", jobAdDesc: "The job or internship offer I am applying to.", jobAdBtn: "View the ad",
+      jobAdTitle: "Targeted position", jobAdDesc: "Description of the junior software engineer position in video games that I am aiming for after my studies.", jobAdBtn: "View the position",
       coverTitle: "Cover letter", coverDesc: "My cover letter for this ad, to go with my CVs above.", coverBtn: "Open the letter",
       janTitle: "January presentation", janDesc: "Slides on the research I did for my professional project (PPP).", janBtn: "View the presentation",
       download: "Open CV", pitchTitle: "Elevator pitch", pitchLabel: "Elevator pitch, 2 minutes 56",
@@ -164,6 +164,28 @@ window.SITE = {
                      "Project management and coordination of external contractors (animators, VFX/SFX artists) within an allocated budget.",
                      "Management of a community of more than 10,000 members (recruiting and supervising a moderation team, support and testing phases)."] },
       tags:   { fr: ["Roblox", "Luau", "Client-serveur", "UI/UX", "Gestion de projet", "Community management"], en: ["Roblox", "Luau", "Client-server", "UI/UX", "Project management", "Community management"] }
+    },
+    {
+      type: "projet", art: "stage", category: "academique",
+      title:  { fr: "Piano7", en: "Piano7" },
+      role:   { fr: "Projet collaboratif · 1re année, ENSEEIHT", en: "Team project · 1st year, ENSEEIHT" },
+      desc:   { fr: ["Conception et développement collaboratif d'une application d'apprentissage du piano en Java.",
+                     "Application de la méthodologie Agile / Scrum : gestion du backlog via des User Stories, planification par Sprints et phases d'exploration technique (Spikes)."],
+                en: ["Collaborative design and development of a piano-learning application in Java.",
+                     "Application of the Agile / Scrum methodology: backlog managed through User Stories, planning in Sprints and technical exploration phases (Spikes)."] },
+      tags:   { fr: ["Java", "Agile", "Scrum", "Travail en équipe"], en: ["Java", "Agile", "Scrum", "Teamwork"] }
+    },
+    {
+      type: "projet", art: "spark", category: "academique",
+      title:  { fr: "Minishell", en: "Minishell" },
+      role:   { fr: "Projet individuel · 1re année, ENSEEIHT", en: "Individual project · 1st year, ENSEEIHT" },
+      desc:   { fr: ["Développement en C d'un interpréteur de commandes Unix (API système POSIX).",
+                     "Gestion du cycle de vie des processus et de l'exécution de commandes via les appels système (fork, exec, wait).",
+                     "Gestion des signaux (SIGINT, SIGTSTP, SIGCHLD), des redirections d'entrées/sorties et des tubes de communication (pipe)."],
+                en: ["Development in C of a Unix command interpreter (POSIX system API).",
+                     "Process life-cycle management and command execution through system calls (fork, exec, wait).",
+                     "Handling of signals (SIGINT, SIGTSTP, SIGCHLD), input/output redirections and communication pipes."] },
+      tags:   { fr: ["C", "POSIX", "Systèmes", "Processus"], en: ["C", "POSIX", "Systems", "Processes"] }
     }
   ],
 
