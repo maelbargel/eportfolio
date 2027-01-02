@@ -91,7 +91,7 @@ window.SITE = {
   /* Rapports de stage (page Développement de carrière). Pour en ajouter un : copie un bloc.
      file : chemin du PDF, ex. "docs/rapport-stage-japon.pdf" (laisse "" tant qu'il n'est pas prêt). */
   reports: [
-    { file: "",
+    { file: "docs/rapport-stage-japon.pdf", btn: { fr: "Lire le rapport", en: "Read the report" },
       title: { fr: "Rapport de stage – Japon", en: "Internship report – Japan" },
       desc:  { fr: "Stage de 4 semaines dans un hôtel à Izu-Kogen (Hannari), été 2026.", en: "4-week internship in a hotel in Izu-Kogen (Hannari), summer 2026." } },
     { file: "docs/attestation-sejour-japon.pdf", btn: { fr: "Voir l'attestation", en: "View the certificate" },
